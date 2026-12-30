@@ -28,7 +28,7 @@ for (let r = 0; r * 3 < PROJECTS.length; r++) {
   const row = document.createElement('div'); row.className = 'row'; row.style.setProperty('--cols', WIDTHS[r % 3]);
   row.innerHTML = PROJECTS.slice(r * 3, r * 3 + 3).map(([name, line, repo, img, alt]) => `
     <a class="key" href="${GITHUB}/${repo}" target="_blank" rel="noopener">
-      <img src="images/${img}" alt="${alt}"${/sales|financial|brawlops|spacecraft|iris|malnutrition/.test(img) ? ' class="whole"' : ''} loading="lazy" draggable="false">
+      <img src="${img}" alt="${alt}"${/sales|financial|brawlops|spacecraft|iris|malnutrition/.test(img) ? ' class="whole"' : ''} loading="lazy" draggable="false">
       <span class="name">${name}</span><span class="line">${line}</span>
     </a>`).join('');
   board.append(row);
